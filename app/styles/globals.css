@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./_button.css";
+@import "./_input.css";
 
 :root {
   --background: #ffffff;
